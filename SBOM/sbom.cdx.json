@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/PyGObject"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "python3-pygobject",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pygobject"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.50.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3e199e684bfbcc375636a6c89568f32b552824ff7a8cbff10d3cf5963ccbaf6a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f56580af671fa7a61fc4c2f83488d84f17d0da7395c2ab2758820c834aa1a5e1"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pygobject@3.50.0-1",
+      "type": "library",
+      "version": "3.50.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4500ad3dbf331773d8dedf7212544c999a76fc96b63a91b3dcac1e5925a1d103"
+        }
+      ],
+      "name": "pygobject-3.50.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/2b/58/d34e67a79631177e3c08e7d02b5165147f590171f2cae6769502af5f7f7e/pygobject-3.50.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pygobject-3.50.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "pygobject",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-pygobject"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pygobject"
+        }
+      ],
+      "purl": "pkg:pypi/pygobject@3.50.0",
+      "type": "library",
+      "version": "3.50.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/PyGObject"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "python3-pygobject",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pygobject"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.50.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3e199e684bfbcc375636a6c89568f32b552824ff7a8cbff10d3cf5963ccbaf6a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f56580af671fa7a61fc4c2f83488d84f17d0da7395c2ab2758820c834aa1a5e1"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pygobject@3.50.0-1",
+      "type": "library",
+      "version": "3.50.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-pygobject:python3-pygobject:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "glib-devel",
+      "gobject-introspection-devel",
+      "python3-devel",
+      "python3-setuptools",
+      "which"
+    ],
+    "Provides": [
+      "python3-gobject-base"
+    ],
+    "Requires": [
+      "glib",
+      "gobject-introspection",
+      "python3",
+      "python3-pygobject = 3.50.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/pygobject@3.50.0",
+    "purl_rpm": "pkg:rpm/python3-pygobject@3.50.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "pygobject",
+      "version": "3.50.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f56580af671fa7a61fc4c2f83488d84f17d0da7395c2ab2758820c834aa1a5e1",
+  "metadata_format": 2,
+  "package_dir": "python3-pygobject",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-pygobject.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "pygobject-3.50.0.tar.gz",
+        "gost12": "a55d693057b5a60dd18224ada71a70af8a5a97fbe553affe8fcaf7451a934316",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "pygobject-3.50.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/2b/58/d34e67a79631177e3c08e7d02b5165147f590171f2cae6769502af5f7f7e/pygobject-3.50.0.tar.gz",
+        "sha256": "4500ad3dbf331773d8dedf7212544c999a76fc96b63a91b3dcac1e5925a1d103",
+        "size": 1080367,
+        "token": "https://files.pythonhosted.org/packages/2b/58/d34e67a79631177e3c08e7d02b5165147f590171f2cae6769502af5f7f7e/pygobject-3.50.0.tar.gz",
+        "wanted": "pygobject-3.50.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.50.0-1",
+    "gost12": "559dbe84d6c741eed310cfc3dbe11c2e903faa20d8d58e7249bad5f32853a8ce",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "python3-pygobject",
+    "preprocessed_sha256": "5173d43400aff49423633400aec6d9c1438175c02e880075df6cf8cb6345c598",
+    "release": "1",
+    "sha256": "3e199e684bfbcc375636a6c89568f32b552824ff7a8cbff10d3cf5963ccbaf6a",
+    "summary": "Python 3 modules for integration with GObject",
+    "url": "https://pypi.org/project/PyGObject",
+    "version": "3.50.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.org"
+    ]
+  }
+}

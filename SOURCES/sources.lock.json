@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "pygobject-3.50.0.tar.gz",
+      "gost12": "a55d693057b5a60dd18224ada71a70af8a5a97fbe553affe8fcaf7451a934316",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "pygobject-3.50.0.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/2b/58/d34e67a79631177e3c08e7d02b5165147f590171f2cae6769502af5f7f7e/pygobject-3.50.0.tar.gz",
+      "sha256": "4500ad3dbf331773d8dedf7212544c999a76fc96b63a91b3dcac1e5925a1d103",
+      "size": 1080367,
+      "token": "https://files.pythonhosted.org/packages/2b/58/d34e67a79631177e3c08e7d02b5165147f590171f2cae6769502af5f7f7e/pygobject-3.50.0.tar.gz",
+      "wanted": "pygobject-3.50.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-pygobject",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.50.0-1",
+    "name": "python3-pygobject",
+    "release": "1",
+    "version": "3.50.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-pygobject.spec",
+    "gost12": "559dbe84d6c741eed310cfc3dbe11c2e903faa20d8d58e7249bad5f32853a8ce",
+    "preprocessed_sha256": "5173d43400aff49423633400aec6d9c1438175c02e880075df6cf8cb6345c598",
+    "sha256": "3e199e684bfbcc375636a6c89568f32b552824ff7a8cbff10d3cf5963ccbaf6a"
+  }
+}
